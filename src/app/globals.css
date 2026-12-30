@@ -1,1 +1,14 @@
 @import "tailwindcss";
+
+/* Sampled from https://hukilaumarketplace.com/ navbar, footer, links and buttons. */
+@theme {
+  /* Slightly darker than the official #b06639 so white text meets 4.5:1 contrast. */
+  --color-clay: #aa6237;
+  --color-shell: #ffffff;
+  --color-lagoon: #3b8087;
+  --color-surf: #0bb4aa;
+
+  /* Additional background and text colors for the pickup demo. */
+  --color-sand: #fff9ee;
+  --color-ink: #173e40;
+}

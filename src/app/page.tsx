@@ -1,12 +1,12 @@
 export default function Home() {
   return (
-    <main className="grid min-h-dvh place-items-center bg-stone-50 px-6 text-center text-stone-900">
+    <main className="grid flex-1 place-items-center px-6 py-16 text-center">
       <div>
-        <p className="text-sm font-semibold tracking-widest uppercase">Pickup demo</p>
+        <p className="text-sm font-bold tracking-[0.2em] uppercase">Pickup menu</p>
         <h1 className="my-5 font-serif text-5xl tracking-tight sm:text-7xl">
-          Hukilau Marketplace
+          Start Ordering
         </h1>
-        <p>The demo menu is coming soon. Ordering is currently unavailable.</p>
+        <p className="text-lg">We&apos;re preparing the demo menu. Ordering is currently unavailable.</p>
       </div>
     </main>
   );
